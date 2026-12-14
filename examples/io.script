@@ -1,0 +1,10 @@
+def io_demo():
+  i = 0
+  while i < 3:
+    set_standard_digital_out(0, True)
+    sleep(0.6)
+    set_standard_digital_out(0, False)
+    sleep(0.6)
+    i = i + 1
+  end
+end

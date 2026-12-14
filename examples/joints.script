@@ -1,0 +1,8 @@
+def joint_demo():
+  q = get_actual_joint_positions()
+  target = q
+  target[0] = q[0] + d2r(25)
+  movej(target, a=1.4, v=0.8)
+  sleep(0.5)
+  movej(q, a=1.4, v=0.8)
+end

@@ -1,0 +1,49 @@
+{
+  "name": "ursim-web",
+  "version": "0.1.0",
+  "description": "Practice teaching and simulating Universal Robots e-Series arms in a Three.js workcell.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/neka-nat/ursim-web.git"
+  },
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.14.0"
+  },
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc --noEmit && vite build",
+    "build:static": "tsc --noEmit && vite build --mode static",
+    "preview": "vite preview --host 127.0.0.1",
+    "preview:static": "vite preview --mode static --host 127.0.0.1 --port 4174",
+    "start": "node server/start.mjs",
+    "test": "tsx --test tests/*.test.ts tests/*.test.mjs",
+    "test:browser": "node tests/browser.mjs",
+    "test:static": "node tests/static.mjs",
+    "test:ursim": "tsx tests/ursim.mjs",
+    "licenses": "node scripts/licenses.mjs",
+    "standalone": "node scripts/standalone.mjs",
+    "test:standalone": "node tests/standalone.mjs"
+  },
+  "dependencies": {
+    "@novnc/novnc": "1.7.0",
+    "lucide-react": "^1.0.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "three": "0.187.0",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@types/three": "0.187.0",
+    "@vitejs/plugin-react": "^6.0.0",
+    "playwright": "1.63.0",
+    "tsx": "^4.20.0",
+    "typescript": "~5.9.3",
+    "vite": "^8.0.0"
+  }
+}

@@ -1,0 +1,127 @@
+@media (max-width:1080px) {
+  .app {grid-template-rows:56px minmax(0,1fr) 41px}
+  .topbar,.statusbar {padding:0 15px;gap:10px}
+  .topbar>.divider:first-of-type {margin-left:2px}
+  .brand {font-size:19px;gap:7px}
+  .brand svg {width:29px;height:29px}
+  .bar-button,.bar-button.script-button {padding:0 9px;gap:6px;font-size:13px}
+  .bar-button .chevron {margin-left:0}
+  .bar-utils {gap:0}
+  .header-controls.right {gap:6px}
+  .tcp-values {gap:9px}
+  .view-hud {left:11px;gap:7px;bottom:8px}
+  .axis-gizmo {width:65px;height:65px}
+  .camera-tools {padding:3px 4px;gap:0}
+  .camera-tools button {min-width:31px;height:32px}
+  .camera-tools .divider {margin:0 3px}
+  .pendant {right:1.6%;width:min(51.5vw,calc((100dvh - 130px)*1.328))}
+  .editor-area .numbers,.editor-area .code,.editor-area textarea {font-size:12px}
+  .ps-header .ps-file {font-size:1.37cqw}
+}
+@media (max-height:780px) and (min-width:1081px) {
+  .app {grid-template-rows:56px minmax(0,1fr) 40px}
+  .view-hud {bottom:2px}
+  .axis-gizmo {width:71px;height:71px}
+}
+@media (max-width:860px) {
+  .app {grid-template-rows:53px minmax(0,1fr) 40px}
+  .topbar,.statusbar {padding:0 12px;gap:9px}
+  .topbar>.divider,.place-button span,.pendant-button span,.tcp-values,.state+.divider {display:none}
+  .bar-button {height:34px}
+  .axis-gizmo {display:none}
+  .statusbar .program-status {gap:3px}
+  .file-name span {max-width:27vw}
+  .bar-button.script-button {font-size:12px}
+  .bar-utils button {width:30px}
+  .view-hud {bottom:12px;left:12px}
+  .script-editor {right:10px;top:10px;bottom:10px;width:53vw}
+  .ps-screen .ps-header button {font-size:1.22cqw}
+  .ps-header .ps-file {margin:0}
+  .ps-move .ps-joints,.ps-move .pose-readout {font-size:1.49cqw}
+  .ps-screen .joint-track {border-width:.1cqw}
+  .ps-screen .joint-track i {border-left-width:.22cqw;border-right-width:.22cqw}
+}
+@media (max-width:680px) {
+  .brand strong,.script-button span,.bar-utils button:nth-child(2),.backend-select span,.statusbar .running-label,.bar-button:first-child .chevron {display:none}
+  .topbar,.statusbar {gap:6px;padding:0 9px}
+  .bar-utils button {width:27px}
+  .bar-button,.bar-button.script-button {padding:0 8px;gap:5px}
+  .topbar .bar-button svg {width:17px;height:17px}
+  .bar-spacer {min-width:0}
+  .topbar .header-controls {gap:4px}
+  .bar-button.place-button {padding:0 4px}
+  .header-controls .with-pop:not(:first-child) .popover {left:-64px}
+  .statusbar button {padding:4px;gap:5px}
+  .statusbar .file-name {max-width:37vw}
+  .file-name span {max-width:32vw}
+  .statusbar .backend-select {margin:0}
+  .statusbar {font-size:11px}
+  .statusbar .transport {width:29px}
+  .toast,.task-done {max-width:calc(100% - 28px);left:14px;top:12px;font-size:12px;padding:8px 12px}
+  .modal {border-radius:10px;max-height:calc(100dvh - 120px)}
+  .guide p {font-size:12px}
+  .placement {left:50%;transform:translate(-50%,0);width:min(94%,400px);top:auto;bottom:12px;max-height:50%;border-radius:10px}
+  .placement>header,.placement>footer {padding:10px 15px}
+  .placement p {margin:10px 15px}
+  .xy-entry,.yaw {margin-left:15px;margin-right:15px}
+  .yaw {margin-top:10px}
+  .placement input[type=number] {width:68px}
+}
+@media (max-width:415px) {
+  .bar-button[data-testid="environment"] span {display:none}
+  .topbar .bar-spacer {min-width:2px}
+  .header-controls .with-pop:not(:first-child) .popover {left:-42px}
+  .file-actions button {font-size:12px;padding:0 8px}
+}
+@media (max-width:354px) {
+  .topbar {padding:0 5px;gap:5px}
+  .topbar .brand {display:none}
+  .topbar .with-pop:nth-child(2) .popover {left:-34px}
+  .view-hud .camera-tools button {min-width:28px}
+  .view-hud .view-picker span {display:none}
+  .program-status .file-name svg {display:none}
+}
+.portrait .pendant:not(.expanded) {top:auto;bottom:17px;width:min(96vw,calc((100dvh - 104px)*.74));right:auto;left:50%;transform:translateX(-50%)}
+.portrait .workspace.showing .view-hud,.portrait .workspace.editing .view-hud {left:50%;transform:translateX(-50%);bottom:calc(min(72.3vw,(100dvh - 104px)*.557) + 29px)}
+.portrait .workspace.editing .view-hud {display:none}
+.portrait .pendant .cable {display:none}
+.portrait .placement {left:50%;transform:translateX(-50%);width:min(94%,400px);top:auto;bottom:12px;max-height:50%}
+.portrait .pendant.expanded {width:98vw;top:48%;left:50%;right:auto}
+.portrait .script-editor {top:auto;right:2.5%;bottom:10px;width:95%;height:57%;border-radius:10px}
+.portrait .script-editor header,.portrait .script-editor footer {padding:8px 12px}
+.portrait .file-actions {padding:6px 9px}
+.portrait .file-heading {padding:6px 10px}
+.portrait .editor-check {padding:6px 12px}
+.portrait .loading {left:50%;top:25%;white-space:nowrap}
+@media (max-height:540px) and (orientation:landscape) {
+  .app {grid-template-rows:41px minmax(0,1fr) 32px}
+  .brand {font-size:16px}
+  .bar-button {height:30px}
+  .bar-utils,.axis-gizmo {display:none}
+  .view-hud {bottom:6px;left:8px}
+  .view-hud .camera-tools {border-radius:6px}
+  .camera-tools button {height:26px;min-width:30px;font-size:11px}
+  .camera-tools button svg {width:15px;height:15px}
+  .pendant:not(.expanded) {width:min(49vw,calc((100dvh - 92px)*1.328));top:50%}
+  .pendant.expanded {width:min(96vw,calc((100dvh - 80px)*1.328))}
+  .script-editor {top:5px;bottom:5px;right:7px;border-radius:9px}
+  .script-editor header,.script-editor footer,.file-actions,.editor-check {padding:4px 10px}
+  .script-editor header {font-size:14px}
+  .script-editor .file-heading {display:none}
+  .file-actions button,.script-editor footer button {height:27px;min-height:27px;font-size:11px}
+  .placement {font-size:12px}
+  .placement>header,.placement>footer {padding:7px 13px}
+  .placement>header {font-size:14px}
+  .placement p {margin:5px 13px}
+  .placement .yaw {margin-top:8px}
+  .placement input[type=number] {padding:4px}
+  .placement>footer button {min-height:30px}
+  .modal {max-height:calc(100dvh - 95px)}
+}
+@media (max-height:540px) and (orientation:landscape) and (min-width:681px) {
+  .placement {top:8px;max-height:calc(100% - 16px)}
+}
+@media (max-height:375px) and (orientation:landscape) {
+  .placement header+p {display:none}
+  .placement .xy-entry {margin-top:8px}
+}

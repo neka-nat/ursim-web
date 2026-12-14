@@ -1,0 +1,7 @@
+def linear_demo():
+  start = get_actual_tcp_pose()
+  up = pose_add(start, p[0, 0, 0.06, 0, 0, 0])
+  movel(up, a=1.2, v=0.1)
+  sleep(0.5)
+  movel(start, a=1.2, v=0.1)
+end
